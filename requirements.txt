@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+moviepy==1.0.3
+pdfplumber
+pillow
+edge-tts
+nest-asyncio
+deep-translator
+beautifulsoup4
